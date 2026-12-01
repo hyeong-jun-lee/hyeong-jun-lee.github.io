@@ -63,7 +63,7 @@ GEM
       base64
       ssrf_filter (~> 1.5)
     cssminify2 (2.1.0)
-    csv (3.3.6)
+    csv (3.3.7)
     date (3.5.0)
     deep_merge (1.2.2)
     drb (2.2.3)
@@ -118,7 +118,7 @@ GEM
       nokogiri (>= 1.4)
     htmlcompressor (0.4.0)
     http_parser.rb (0.8.0)
-    httparty (0.24.3)
+    httparty (0.25.1)
       csv
       mini_mime (>= 1.0.0)
       multi_xml (>= 0.5.2)
